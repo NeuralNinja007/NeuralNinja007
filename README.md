@@ -1,180 +1,38 @@
-<h1 align="center">Hi , I'm Mohammed Mubashir</h1>
+<img src="assets/zirae-fields.svg" width="100%" alt="The desert seen from space. Irrigation arms sweep five round fields, and behind them the sand turns green and spells ZIRAE in ripe wheat. Below, a grove of date palms spells the name in Arabic: زراع.">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=1000&color=3DDC84&center=true&vCenter=true&width=900&lines=Software+Developer;AI+%26+Machine+Learning+Engineer;Full-Stack+Developer;Learning+Cybersecurity;Always+Building+Something+New" />
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/mubashir2003/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+# Hi, I'm Mohammed Mubashir
 
-  <a href="https://drive.google.com/file/d/1MDuBSohzFAnBUFPowbreUcXwQZjJEFZp/view" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-  </a>
+I'm a software developer in Hyderabad, and I'm growing **Zirae**, an AI farming assistant for the Gulf. A farmer can type a question, say it out loud or send a photo of the crop, in Arabic or English.
 
-  <a href="mailto:mohammed.mubashir2025@outlook.com">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-  </a>
+The name زراع comes from the Arabic root for sowing. The picture is how desert farms look from space: a long arm carries water in a circle, and the sand behind it turns green.
 
-  <a href="https://your-portfolio.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+## What Zirae does
 
-<h3 align="center">
-Software Developer • AI & Machine Learning Engineer • Full-Stack Developer • Cybersecurity Enthusiast
-</h3>
+- **Looks at a sick plant.** Send a photo and it names the likely disease, says how confident it is, and explains how to treat it.
+- **Checks the weather first.** If rain is likely, it tells you to hold off spraying.
+- **Knows Gulf ground.** Its advice starts from high heat, sandy soil, salt and scarce water, and it talks prices in the local currency.
+- **Listens and talks.** Ask by voice, and have the answer read back to you.
 
----
+It runs on React and FastAPI, with AI models through OpenRouter. The public code is still under its first name: **[see AgriGenius on GitHub](https://github.com/NeuralNinja007/AgriGenius-AI)**.
 
-## 🚀 About Me
+<br>
 
-I'm a Software Developer with a Bachelor's degree in Computer Science, specialized in Artificial Intelligence and Machine Learning.
+<img src="assets/avia-runway.webp" width="100%" alt="A desert runway from above with AVIA PROTECTOR painted on it, and a small white aircraft on final approach.">
 
-I enjoy building intelligent, scalable, and secure software that solves real-world problems. My experience spans full-stack web development, backend engineering, and AI-powered applications using modern technologies.
+## Avia Protector
 
-Alongside software development, I'm actively expanding my knowledge in cybersecurity, cloud computing, and DevOps to build applications that are not only intelligent but also reliable and secure.
+When something goes wrong in the air, a pilot has very little time to think. Avia Protector is an AI assistant that offers guidance to fit the emergency. I'm building it with Python, FastAPI and machine learning.
 
-> **Build • Secure • Learn • Scale**
+<br>
 
----
+<img src="assets/soil-stack.svg" width="100%" alt="The ground under a wheat field, cut open. From the surface down: Interface (React, Next.js, Tailwind CSS, Bootstrap). Services (FastAPI, Node.js, Express). Machine learning (PyTorch, TensorFlow, scikit-learn, LangChain, Hugging Face, OpenAI API). Data (MongoDB, MySQL, pandas, NumPy). Delivery (Docker, GitHub Actions, AWS, Linux). Bedrock (Python, Java, JavaScript). A drill has almost reached the water at the bottom, labelled: still drilling for Kubernetes, system design, web security, penetration testing.">
 
-## 💼 Current Role
+## The ground it grows from
 
-### Software Developer
+I have a bachelor's degree in computer science, specialised in AI and machine learning. I've also built a full-stack MERN app with secure sign-in, and a set of Python projects in prediction, automation and data visualisation.
 
-Currently developing and maintaining scalable web applications, REST APIs, and AI-driven solutions while focusing on clean architecture, performance, maintainability, and user experience.
+Right now I'm drilling toward security, because software people depend on should be hard to break.
 
----
+## Say hello
 
-## 🔭 What I'm Working On
-
-* 🌾 **AgriGenius** — AI-powered agriculture assistant with multilingual support, intelligent crop guidance, disease detection, and weather insights.
-* ✈️ **Avia Protector** — AI-powered aviation emergency assistance platform designed to support pilots during critical situations.
-* ☁️ Learning cloud-native development and DevOps practices.
-
----
-
-## ⚡ Tech Stack
-
-### Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" />
-</p>
-
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
-</p>
-
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### AI / Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-</p>
-
-### DevOps & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,aws" />
-</p>
-
-### Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,figma" />
-</p>
-
-<p>
-<b>Also working with:</b><br>
-OpenAI API • LangChain • Hugging Face • Scikit-learn • Pandas • NumPy
-</p>
-
----
-
-## 🔐 Interests
-
-* Cybersecurity
-* AI & Machine Learning
-* Full-Stack Development
-* Cloud Computing
-* DevOps
-* System Design
-
----
-
-## 📌 Featured Projects
-
-### 🌾 AgriGenius
-
-An AI-powered agriculture platform that helps farmers with crop disease detection, fertilizer recommendations, multilingual assistance, weather insights, and intelligent agricultural guidance.
-
-**Tech Stack**
-
-React • FastAPI • Python • MongoDB • OpenAI
-
-
----
-
-### ✈️ Avia Protector
-
-An AI-powered aviation safety platform designed to assist pilots during emergency situations using intelligent decision support and contextual guidance.
-
-**Tech Stack**
-
-Python • FastAPI • Machine Learning • AI
-
----
-
-### 🛒 MERN Full-Stack Application
-
-A production-ready full-stack application with secure authentication, REST APIs, responsive UI, and database integration.
-
-**Tech Stack**
-
-MongoDB • Express.js • React • Node.js
-
-
----
-
-### 📊 AI & Machine Learning Projects
-
-A collection of machine learning models, predictive analytics, automation scripts, and data visualization projects built using Python and modern AI libraries.
-
----
-
-## 🌱 Currently Learning
-
-* Cybersecurity Fundamentals
-* Web Application Security
-* Penetration Testing
-* Advanced System Design
-* Docker & Kubernetes
-
----
-
-## 🤝 Connect With Me
-
-🌐 **Portfolio:** *Coming Soon*
-
-📸 **Instagram:** <a href="https://www.instagram.com/iammubashirx/?hl=en" target="_blank">@iammubashirx</a>
-
-💼 **LinkedIn:** <a href="https://www.linkedin.com/in/mubashir2003/" target="_blank">Here</a>
-
-📄 **Resume:** <a href="https://drive.google.com/file/d/1MDuBSohzFAnBUFPowbreUcXwQZjJEFZp/view" target="_blank">View Resume</a>
-
-📧 **Email:** <a href="mailto:mohammed.mubashir2025@outlook.com">[mohammed.mubashir2025@outlook.com](mailto:mohammed.mubashir2025@outlook.com)</a>
-
-
----
-
-### Thanks for visiting my profile!
-
-I'm passionate about building intelligent software, exploring cybersecurity, and developing scalable solutions that create real-world impact. I'm always learning, building, and improving as an engineer.
+[LinkedIn](https://www.linkedin.com/in/mubashir2003/) &nbsp;&nbsp; [Résumé](https://drive.google.com/file/d/1MDuBSohzFAnBUFPowbreUcXwQZjJEFZp/view) &nbsp;&nbsp; [Email](mailto:mohammed.mubashir2025@outlook.com) &nbsp;&nbsp; [Instagram](https://www.instagram.com/iammubashirx/)
