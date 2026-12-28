@@ -9,7 +9,7 @@ I'm a software developer in Hyderabad who builds AI that people can talk to, sho
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mubashir2003/"><img src="assets/btn-linkedin.svg" width="190" alt="LinkedIn"></a>
-  <a href="https://drive.google.com/file/d/1MDuBSohzFAnBUFPowbreUcXwQZjJEFZp/view"><img src="assets/btn-resume.svg" width="190" alt="Résumé"></a>
+  <a href="https://github.com/NeuralNinja007/NeuralNinja007/blob/main/Mohammed_Mubashir_Resume.pdf"><img src="assets/btn-resume.svg" width="190" alt="Résumé"></a>
   <a href="mailto:mohammed.mubashir2025@outlook.com"><img src="assets/btn-email.svg" width="190" alt="Email"></a>
   <a href="https://www.instagram.com/iammubashirx/"><img src="assets/btn-instagram.svg" width="190" alt="Instagram"></a>
 </p>
